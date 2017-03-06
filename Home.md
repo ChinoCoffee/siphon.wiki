@@ -2,6 +2,7 @@ Siphon is a blender addon for creating illustrations and animations using freest
 
 ## TODO (must check license conflicts with Blender's GPL)
 
+* freestyle strokes modification with intuitive UI
 * Morphing multiple freestyle view maps with [Menpo](http://www.menpo.org) library
 * Image modification includes:
   * [neural image analogie](https://github.com/awentzonline/image-analogies)
