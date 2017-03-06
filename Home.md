@@ -1,4 +1,4 @@
-Siphon is a blender addon specialized for creating illustrations and animations using [Freestyle](https://docs.blender.org/manual/en/dev/render/freestyle/index.html) module. Siphon is built on Blender's node editor.
+Siphon is a blender addon specialized for creating illustrations and animations using [Freestyle](https://docs.blender.org/manual/en/dev/render/freestyle/index.html) module. It is built on Blender's node editor.
 
 ## TODO (must check license conflicts with Blender's GPL)
 
