@@ -3,10 +3,15 @@ Siphon is a blender addon specialized for creating illustrations and animations 
 ## TODO (must check license conflicts with Blender's GPL)
 
 * Some nodes for modifying freestyle edges and strokes
+  * [Sketch Simplification](http://hi.cs.waseda.ac.jp/%7Eesimo/en/research/sketch/)
+  * Elliptic Fourier descriptors
+  * [ActiveStrokes](https://github.com/benardp/ActiveStrokes)
 * Cache Freestyle view map data
 * Morphing multiple Freestyle view maps with [Menpo](http://www.menpo.org) library
 * Image modification includes:
+  * [neural-style](https://github.com/jcjohnson/neural-style)
   * [neural image analogie](https://github.com/awentzonline/image-analogies)
   * [PaintsChainer](https://paintschainer.preferred.tech)
+  * [Artistic style transfer for videos](https://arxiv.org/abs/1604.08610)
 * Textile generation with [graphcut textures algorithm](https://graphics.ethz.ch/teaching/former/seminar/handouts/Sigg_GraphCutTextures.pdf)
 * Rotoscoping node
